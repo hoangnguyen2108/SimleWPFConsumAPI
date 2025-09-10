@@ -41,7 +41,7 @@ namespace WpfApp1.View
                     ArticlesDataGrid.ItemsSource = root.articles;
                 }else
                 {
-                    MessageBox.Show("Error");
+                    MessageBox.Show("Error"); 
                 }
             }
         }
